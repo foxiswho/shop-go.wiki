@@ -117,12 +117,21 @@ Welcome to the shop-go wiki!
 
 ![用户访问逻辑](doc/img/home-user-visit-logic.png "用户访问逻辑")
 
+## 缓存结构图
+
+![缓存结构图](doc/img/home-cache-middle.png "缓存结构图")
 
  
+## 路由逻辑流程
+
+本图，最好放大了看
+
+![路由逻辑流程](doc/img/home-routing-logic-process.png "路由逻辑流程")
  
- 
- 
- 
+
+## 商品逻辑图
+
+![商品逻辑图](doc/img/home-goods-logic.png "商品逻辑图")
  
  
  
