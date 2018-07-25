@@ -115,7 +115,7 @@ Welcome to the shop-go wiki!
     
 ## 用户访问逻辑
 
-![用户访问逻辑](/doc/img/home-user-visit-logic.png "用户访问逻辑")
+![用户访问逻辑](doc/img/home-user-visit-logic.png "用户访问逻辑")
 
 
  
