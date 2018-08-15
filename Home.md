@@ -136,7 +136,9 @@ Welcome to the shop-go wiki!
 ![商品逻辑图](doc/img/home-goods-logic.png "商品逻辑图")
  
  
+## 商品价格逻辑图
  
+![商品价格逻辑图](doc/img/home-goods-price.png "商品价格逻辑图")
  
  
  
