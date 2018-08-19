@@ -2,6 +2,8 @@
    - [install](https://github.com/foxiswho/shop-go/wiki/a.install)
    - [setting](https://github.com/foxiswho/shop-go/wiki/b.setting)
    - [open-tracing](https://github.com/foxiswho/shop-go/wiki/c.open-tracing)
+   - [controler](https://github.com/foxiswho/shop-go/wiki/e.controler.md)
+       - [router](https://github.com/foxiswho/shop-go/wiki/f.router.md)
    - [design](https://github.com/foxiswho/shop-go/wiki/d.design)
    - [run](https://github.com/foxiswho/shop-go/wiki/r.run)
    - [bind](https://github.com/foxiswho/shop-go/wiki/s.bind)
