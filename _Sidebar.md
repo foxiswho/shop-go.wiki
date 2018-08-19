@@ -1,11 +1,11 @@
 # 案例
-   - [install](https://github.com/foxiswho/shop-go/wiki/1.install)
-   - [setting](https://github.com/foxiswho/shop-go/wiki/2.setting)
-   - [open-tracing](https://github.com/foxiswho/shop-go/wiki/3.open-tracing)
-   - [design](https://github.com/foxiswho/shop-go/wiki/21.design)
-   - [run](https://github.com/foxiswho/shop-go/wiki/90.run)
-   - [bind](https://github.com/foxiswho/shop-go/wiki/101.bind)
-   - [deploy](https://github.com/foxiswho/shop-go/wiki/110.deploy)
+   - [install](https://github.com/foxiswho/shop-go/wiki/a.install)
+   - [setting](https://github.com/foxiswho/shop-go/wiki/b.setting)
+   - [open-tracing](https://github.com/foxiswho/shop-go/wiki/c.open-tracing)
+   - [design](https://github.com/foxiswho/shop-go/wiki/d.design)
+   - [run](https://github.com/foxiswho/shop-go/wiki/r.run)
+   - [bind](https://github.com/foxiswho/shop-go/wiki/s.bind)
+   - [deploy](https://github.com/foxiswho/shop-go/wiki/t.deploy)
    
 # 结构
    - [dir](https://github.com/foxiswho/shop-go/wiki/100.dir)
